@@ -20,7 +20,7 @@ bar k fill at bar k+1's open. Amounts are quote units (micro-USDC).
 import json
 import sys
 
-DIP = 0.0175        # 6-bar drop that qualifies as oversold
+DIP = 0.02          # 6-bar drop that qualifies as oversold
 KNIFE = 0.010       # latest 1-bar drop beyond this = still falling, skip
 TAKE_PROFIT = 0.025
 STOP_LOSS = 0.06
